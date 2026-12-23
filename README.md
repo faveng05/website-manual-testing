@@ -1,5 +1,6 @@
 # Website Manual Testing – QA Practice
-
+## Bug Tracking Board
+ [View the project board and bug reports](https://github.com/users/faveng05/projects/1)
 ## Project Overview
 This project focuses on performing manual testing on a website as part of a Software Testing practice assignment.
 
